@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    environment:
+      STUDENT_NAME: "Yasmine Zegaoui"
+    ports:
+      - "5000:5000"
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
